@@ -1,0 +1,1 @@
+[```Next```](https://github.com/PrateekPathak9002/swifty/wiki/Buttons)
