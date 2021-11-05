@@ -10,4 +10,5 @@ Example
 <button class='sw-btn primary'> Primary button </button>
 <button class='sw-btn secondary '> Secondary button </button>
 ```
+The following image is how the buttons look without focus.
 ![Button-Images](https://i.ibb.co/GkHcbHZ/buttons.png)
