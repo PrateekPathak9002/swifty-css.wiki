@@ -22,6 +22,6 @@ Example
 <button class="sw-btn-outline-danger">Outline danger  </button>
 <button class="sw-btn-outline-success">Outline success  </button>
 ```
-The following image is how the buttons look without focus.
+The following image is how the buttons look in the example.html file.
 
-![Button-Images](https://i.ibb.co/GkHcbHZ/buttons.png)
+![Button-Images](https://i.ibb.co/ws7k0hG/buttons.png)
