@@ -1,1 +1,1 @@
-TO use inputs , use the class ```sw-inp```
+To use inputs , use the class ```sw-inp```
